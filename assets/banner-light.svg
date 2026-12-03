@@ -6,7 +6,7 @@
    role="img"
    aria-label="NetModules Ltd — Modular software and AI systems"
    version="1.1"
-   id="svg61"
+   id="svg81"
    sodipodi:docname="banner-light.svg"
    inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -14,7 +14,7 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <sodipodi:namedview
-     id="namedview61"
+     id="namedview81"
      pagecolor="#ffffff"
      bordercolor="#000000"
      borderopacity="0.25"
@@ -22,17 +22,17 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="16.744289"
-     inkscape:cx="274.72054"
-     inkscape:cy="197.61962"
+     inkscape:zoom="0.52325902"
+     inkscape:cx="871.46133"
+     inkscape:cy="636.3961"
      inkscape:window-width="1920"
      inkscape:window-height="1010"
      inkscape:window-x="-6"
      inkscape:window-y="-6"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg61" />
+     inkscape:current-layer="svg81" />
   <defs
-     id="defs28">
+     id="defs48">
     <!-- Light background gradient -->
     <linearGradient
        id="bg-light"
@@ -142,7 +142,7 @@
     </linearGradient>
     <!-- Brand brick gradients -->
     <linearGradient
-       id="brick-red-l"
+       id="brick-red-fill-l"
        x1="0%"
        y1="0%"
        x2="100%"
@@ -157,7 +157,7 @@
          id="stop17" />
     </linearGradient>
     <linearGradient
-       id="brick-lime-l"
+       id="brick-lime-fill-l"
        x1="0%"
        y1="0%"
        x2="100%"
@@ -172,7 +172,7 @@
          id="stop19" />
     </linearGradient>
     <linearGradient
-       id="brick-cyan-l"
+       id="brick-cyan-fill-l"
        x1="0%"
        y1="0%"
        x2="100%"
@@ -187,7 +187,7 @@
          id="stop21" />
     </linearGradient>
     <linearGradient
-       id="brick-slot-l"
+       id="brick-slot-fill-l"
        x1="0%"
        y1="0%"
        x2="100%"
@@ -205,6 +205,110 @@
          stop-color="#D4D8DD"
          id="stop24" />
     </linearGradient>
+    <!-- Pure vector stud rim gradients (3D top-left highlight to bottom-right shade) -->
+    <linearGradient
+       id="stud-rim-red-l"
+       x1="15%"
+       y1="15%"
+       x2="85%"
+       y2="85%">
+      <stop
+         offset="0%"
+         stop-color="#FF7878"
+         id="stop25" />
+      <stop
+         offset="48%"
+         stop-color="#E20000"
+         id="stop26" />
+      <stop
+         offset="100%"
+         stop-color="#9E0000"
+         id="stop27" />
+    </linearGradient>
+    <linearGradient
+       id="stud-rim-lime-l"
+       x1="15%"
+       y1="15%"
+       x2="85%"
+       y2="85%">
+      <stop
+         offset="0%"
+         stop-color="#E0FF85"
+         id="stop28" />
+      <stop
+         offset="48%"
+         stop-color="#9AE200"
+         id="stop29" />
+      <stop
+         offset="100%"
+         stop-color="#629400"
+         id="stop30" />
+    </linearGradient>
+    <linearGradient
+       id="stud-rim-cyan-l"
+       x1="15%"
+       y1="15%"
+       x2="85%"
+       y2="85%">
+      <stop
+         offset="0%"
+         stop-color="#A6FCFF"
+         id="stop31" />
+      <stop
+         offset="48%"
+         stop-color="#00DAE2"
+         id="stop32" />
+      <stop
+         offset="100%"
+         stop-color="#009099"
+         id="stop33" />
+    </linearGradient>
+    <linearGradient
+       id="stud-rim-slot-l"
+       x1="15%"
+       y1="15%"
+       x2="85%"
+       y2="85%">
+      <stop
+         offset="0%"
+         stop-color="#F5F7FA"
+         id="stop34" />
+      <stop
+         offset="48%"
+         stop-color="#C7CCD3"
+         id="stop35" />
+      <stop
+         offset="100%"
+         stop-color="#8F96A0"
+         id="stop36" />
+    </linearGradient>
+    <!-- Pure SVG 1.1 radial shadow for LEGO circular posts (100% Inkscape compatible, no filters) -->
+    <radialGradient
+       id="stud-cast-shadow-l"
+       cx="50%"
+       cy="50%"
+       r="50%">
+      <stop
+         offset="0%"
+         stop-color="#000000"
+         stop-opacity="0.42"
+         id="stop37" />
+      <stop
+         offset="56%"
+         stop-color="#000000"
+         stop-opacity="0.30"
+         id="stop38" />
+      <stop
+         offset="80%"
+         stop-color="#000000"
+         stop-opacity="0.10"
+         id="stop39" />
+      <stop
+         offset="100%"
+         stop-color="#000000"
+         stop-opacity="0"
+         id="stop40" />
+    </radialGradient>
     <!-- Recessed slot shadows -->
     <linearGradient
        id="slot-top-shadow-l"
@@ -216,12 +320,12 @@
          offset="0%"
          stop-color="#1E293B"
          stop-opacity="0.48"
-         id="stop25" />
+         id="stop41" />
       <stop
          offset="100%"
          stop-color="#1E293B"
          stop-opacity="0"
-         id="stop26" />
+         id="stop42" />
     </linearGradient>
     <linearGradient
        id="slot-left-shadow-l"
@@ -233,40 +337,13 @@
          offset="0%"
          stop-color="#1E293B"
          stop-opacity="0.48"
-         id="stop27" />
+         id="stop43" />
       <stop
          offset="100%"
          stop-color="#1E293B"
          stop-opacity="0"
-         id="stop28" />
+         id="stop44" />
     </linearGradient>
-    <!-- Drop shadows -->
-    <filter
-       id="stud-shadow-l"
-       x="0"
-       y="0"
-       width="1"
-       height="1">
-      <feDropShadow
-         dx="3"
-         dy="4"
-         stdDeviation="3.0"
-         flood-color="#000000"
-         flood-opacity="0.34" />
-    </filter>
-    <filter
-       id="logo-shadow-l"
-       x="-0.0046875"
-       y="-0.0046875"
-       width="1.009375"
-       height="1.009375">
-      <feDropShadow
-         dx="0"
-         dy="8"
-         stdDeviation="10"
-         flood-color="#0F172A"
-         flood-opacity="0.14" />
-    </filter>
     <!-- Subtle modular dot pattern -->
     <pattern
        id="dot-grid-l"
@@ -279,7 +356,7 @@
          r="1"
          fill="#64748B"
          fill-opacity="0.14"
-         id="circle28" />
+         id="circle44" />
     </pattern>
     <clipPath
        id="card-clip-l">
@@ -289,66 +366,101 @@
          width="1200"
          height="260"
          rx="16"
-         id="rect28" />
+         id="rect44" />
+    </clipPath>
+    <clipPath
+       id="brick-tl-clip-l">
+      <rect
+         x="0"
+         y="0"
+         width="76"
+         height="76"
+         id="rect45" />
+    </clipPath>
+    <clipPath
+       id="brick-tr-clip-l">
+      <rect
+         x="76"
+         y="0"
+         width="76"
+         height="76"
+         id="rect46" />
+    </clipPath>
+    <clipPath
+       id="brick-bl-clip-l">
+      <rect
+         x="0"
+         y="76"
+         width="76"
+         height="76"
+         id="rect47" />
+    </clipPath>
+    <clipPath
+       id="brick-br-clip-l">
+      <rect
+         x="76"
+         y="76"
+         width="76"
+         height="76"
+         id="rect48" />
     </clipPath>
   </defs>
   <g
-     clip-path="url(#card-clip-l)"
-     id="g61">
+     id="banner-root"
+     clip-path="url(#card-clip-l)">
     <!-- Base canvas -->
     <rect
        width="1200"
        height="260"
        fill="url(#bg-light)"
-       id="rect29" />
+       id="rect49" />
     <rect
        width="1200"
        height="260"
        fill="url(#dot-grid-l)"
-       id="rect30" />
+       id="rect50" />
     <rect
        width="1200"
        height="260"
        fill="url(#glow-cyan-l)"
-       id="rect31" />
+       id="rect51" />
     <rect
        width="1200"
        height="260"
        fill="url(#glow-lime-l)"
-       id="rect32" />
+       id="rect52" />
     <rect
        width="1200"
        height="260"
        fill="url(#glow-red-l)"
-       id="rect33" />
+       id="rect53" />
     <!-- Subtle utopian horizon arcs & modular constellation (right side) -->
     <g
-       opacity="0.95"
-       id="g44">
+       id="horizon-graphic"
+       opacity="0.95">
       <path
          d="M 680 270 A 460 460 0 0 1 1240 95"
          fill="none"
          stroke="url(#horizon-stroke-l)"
          stroke-width="1.5"
-         id="path33" />
+         id="path53" />
       <path
          d="M 760 270 A 380 380 0 0 1 1240 135"
          fill="none"
          stroke="#00B8C2"
          stroke-opacity="0.16"
          stroke-width="1"
-         id="path34" />
+         id="path54" />
       <path
          d="M 845 270 A 295 295 0 0 1 1240 175"
          fill="none"
          stroke="#7CC400"
          stroke-opacity="0.18"
          stroke-width="1"
-         id="path35" />
-      <!-- Modular floating tiles -->
+         id="path55" />
       <g
-         transform="translate(925, 42)"
-         id="g43">
+         id="modular-constellation"
+         transform="translate(925, 42)">
         <line
            x1="36"
            y1="36"
@@ -358,7 +470,7 @@
            stroke-opacity="0.24"
            stroke-width="1.2"
            stroke-dasharray="3 4"
-           id="line35" />
+           id="line55" />
         <line
            x1="108"
            y1="36"
@@ -368,7 +480,7 @@
            stroke-opacity="0.28"
            stroke-width="1.2"
            stroke-dasharray="3 4"
-           id="line36" />
+           id="line56" />
         <line
            x1="36"
            y1="36"
@@ -378,7 +490,7 @@
            stroke-opacity="0.26"
            stroke-width="1.2"
            stroke-dasharray="3 4"
-           id="line37" />
+           id="line57" />
         <line
            x1="66"
            y1="112"
@@ -388,7 +500,7 @@
            stroke-opacity="0.26"
            stroke-width="1.2"
            stroke-dasharray="3 4"
-           id="line38" />
+           id="line58" />
         <line
            x1="108"
            y1="36"
@@ -397,8 +509,7 @@
            stroke="#64748B"
            stroke-opacity="0.18"
            stroke-width="1"
-           id="line39" />
-        <!-- Tile 1 (Red accent) -->
+           id="line59" />
         <rect
            x="14"
            y="14"
@@ -410,15 +521,14 @@
            stroke="#E20000"
            stroke-opacity="0.45"
            stroke-width="1.2"
-           id="rect39" />
+           id="rect59" />
         <circle
            cx="36"
            cy="36"
            r="9"
            fill="#E20000"
            fill-opacity="0.88"
-           id="circle39" />
-        <!-- Tile 2 (Lime accent) -->
+           id="circle59" />
         <rect
            x="86"
            y="14"
@@ -430,15 +540,14 @@
            stroke="#84CC16"
            stroke-opacity="0.55"
            stroke-width="1.2"
-           id="rect40" />
+           id="rect60" />
         <circle
            cx="108"
            cy="36"
            r="9"
            fill="#9AE200"
            fill-opacity="0.92"
-           id="circle40" />
-        <!-- Tile 3 (Cyan accent) -->
+           id="circle60" />
         <rect
            x="44"
            y="90"
@@ -450,15 +559,14 @@
            stroke="#06B6D4"
            stroke-opacity="0.55"
            stroke-width="1.2"
-           id="rect41" />
+           id="rect61" />
         <circle
            cx="66"
            cy="112"
            r="9"
            fill="#00DAE2"
            fill-opacity="0.92"
-           id="circle41" />
-        <!-- Tile 4 (Open modular slot) -->
+           id="circle61" />
         <rect
            x="120"
            y="106"
@@ -471,7 +579,7 @@
            stroke-opacity="0.55"
            stroke-width="1.2"
            stroke-dasharray="4 3"
-           id="rect42" />
+           id="rect62" />
         <circle
            cx="142"
            cy="128"
@@ -480,8 +588,7 @@
            stroke="#94A3B8"
            stroke-opacity="0.65"
            stroke-width="1.4"
-           id="circle42" />
-        <!-- Distant Horizon Node -->
+           id="circle62" />
         <rect
            x="160"
            y="48"
@@ -493,21 +600,40 @@
            stroke="#0EA5E9"
            stroke-opacity="0.35"
            stroke-width="1"
-           id="rect43" />
+           id="rect63" />
         <circle
            cx="178"
            cy="66"
            r="6"
            fill="#0EA5E9"
            fill-opacity="0.75"
-           id="circle43" />
+           id="circle63" />
       </g>
     </g>
-    <!-- Official NetModules 2x2 Modular Brick Logo -->
+    <!-- Official NetModules 2x2 Modular Brick Logo (Pure SVG 1.1 — 100% Inkscape editable) -->
     <g
-       transform="translate(56, 54)"
-       filter="url(#logo-shadow-l)"
-       id="g55">
+       id="netmodules-logo"
+       transform="translate(56, 54)">
+      <!-- Soft layered frame drop shadow (no SVG filter required) -->
+      <rect
+         x="-8"
+         y="3"
+         width="168"
+         height="168"
+         rx="14"
+         fill="#0F172A"
+         fill-opacity="0.05"
+         id="rect64" />
+      <rect
+         x="-6"
+         y="1"
+         width="164"
+         height="164"
+         rx="12"
+         fill="#0F172A"
+         fill-opacity="0.07"
+         id="rect65" />
+      <!-- Outer mat frame -->
       <rect
          x="-4"
          y="-4"
@@ -517,166 +643,187 @@
          fill="#FFFFFF"
          stroke="#E2E8F0"
          stroke-width="1.5"
-         id="rect44" />
+         id="rect66" />
+      <!-- Top-Left: Red Brick -->
       <g
-         id="g54">
-        <!-- Top-Left: Red Brick -->
+         id="brick-red"
+         clip-path="url(#brick-tl-clip-l)">
         <rect
            x="0"
            y="0"
            width="76"
            height="76"
-           fill="url(#brick-red-l)"
-           id="rect45" />
+           fill="url(#brick-red-fill-l)"
+           id="rect67" />
         <path
            d="M 0 0 L 76 0 L 73 3 L 3 3 L 3 73 L 0 76 Z"
            fill="#FF6666"
            fill-opacity="0.45"
-           id="path45" />
+           id="path67" />
         <path
            d="M 76 0 L 76 76 L 0 76 L 3 73 L 73 73 L 73 3 Z"
            fill="#8A0000"
            fill-opacity="0.52"
-           id="path46" />
+           id="path68" />
         <circle
+           id="stud-red-shadow"
+           cx="43.5"
+           cy="44.5"
+           r="26.5"
+           fill="url(#stud-cast-shadow-l)" />
+        <circle
+           id="stud-red-rim"
            cx="38"
            cy="38"
-           r="21"
-           fill="#E20000"
-           filter="url(#stud-shadow-l)"
-           id="circle46" />
+           r="21.5"
+           fill="url(#stud-rim-red-l)" />
         <circle
+           id="stud-red-face"
            cx="38"
            cy="38"
-           r="21"
-           fill="none"
-           stroke="#FF7070"
-           stroke-opacity="0.5"
-           stroke-width="1.4"
-           id="circle47" />
-        <!-- Top-Right: Lime Brick -->
+           r="19.8"
+           fill="#E20000" />
+      </g>
+      <!-- Top-Right: Lime Brick -->
+      <g
+         id="brick-lime"
+         clip-path="url(#brick-tr-clip-l)">
         <rect
            x="76"
            y="0"
            width="76"
            height="76"
-           fill="url(#brick-lime-l)"
-           id="rect47" />
+           fill="url(#brick-lime-fill-l)"
+           id="rect68" />
         <path
            d="M 76 0 L 152 0 L 149 3 L 79 3 L 79 73 L 76 76 Z"
            fill="#DAFF70"
            fill-opacity="0.55"
-           id="path47" />
+           id="path69" />
         <path
            d="M 152 0 L 152 76 L 76 76 L 79 73 L 149 73 L 149 3 Z"
            fill="#5D8C00"
            fill-opacity="0.52"
-           id="path48" />
+           id="path70" />
         <circle
+           id="stud-lime-shadow"
+           cx="119.5"
+           cy="44.5"
+           r="26.5"
+           fill="url(#stud-cast-shadow-l)" />
+        <circle
+           id="stud-lime-rim"
            cx="114"
            cy="38"
-           r="21"
-           fill="#9AE200"
-           filter="url(#stud-shadow-l)"
-           id="circle48" />
+           r="21.5"
+           fill="url(#stud-rim-lime-l)" />
         <circle
+           id="stud-lime-face"
            cx="114"
            cy="38"
-           r="21"
-           fill="none"
-           stroke="#D8FF7A"
-           stroke-opacity="0.55"
-           stroke-width="1.4"
-           id="circle49" />
-        <!-- Bottom-Left: Cyan Brick -->
+           r="19.8"
+           fill="#9AE200" />
+      </g>
+      <!-- Bottom-Left: Cyan Brick -->
+      <g
+         id="brick-cyan"
+         clip-path="url(#brick-bl-clip-l)">
         <rect
            x="0"
            y="76"
            width="76"
            height="76"
-           fill="url(#brick-cyan-l)"
-           id="rect49" />
+           fill="url(#brick-cyan-fill-l)"
+           id="rect70" />
         <path
            d="M 0 76 L 76 76 L 73 79 L 3 79 L 3 149 L 0 152 Z"
            fill="#8CF9FC"
            fill-opacity="0.55"
-           id="path49" />
+           id="path71" />
         <path
            d="M 76 76 L 76 152 L 0 152 L 3 149 L 73 149 L 73 79 Z"
            fill="#008C94"
            fill-opacity="0.52"
-           id="path50" />
+           id="path72" />
         <circle
+           id="stud-cyan-shadow"
+           cx="43.5"
+           cy="120.5"
+           r="26.5"
+           fill="url(#stud-cast-shadow-l)" />
+        <circle
+           id="stud-cyan-rim"
            cx="38"
            cy="114"
-           r="21"
-           fill="#00DAE2"
-           filter="url(#stud-shadow-l)"
-           id="circle50" />
+           r="21.5"
+           fill="url(#stud-rim-cyan-l)" />
         <circle
+           id="stud-cyan-face"
            cx="38"
            cy="114"
-           r="21"
-           fill="none"
-           stroke="#99FAFD"
-           stroke-opacity="0.6"
-           stroke-width="1.4"
-           id="circle51" />
-        <!-- Bottom-Right: Recessed Silver Brick Slot -->
+           r="19.8"
+           fill="#00DAE2" />
+      </g>
+      <!-- Bottom-Right: Recessed Silver Brick Slot -->
+      <g
+         id="brick-recessed"
+         clip-path="url(#brick-br-clip-l)">
         <rect
            x="76"
            y="76"
            width="76"
            height="76"
-           fill="url(#brick-slot-l)"
-           id="rect51" />
+           fill="url(#brick-slot-fill-l)"
+           id="rect72" />
         <rect
            x="76"
            y="76"
            width="76"
            height="22"
            fill="url(#slot-top-shadow-l)"
-           id="rect52" />
+           id="rect73" />
         <rect
            x="76"
            y="76"
            width="22"
            height="76"
            fill="url(#slot-left-shadow-l)"
-           id="rect53" />
+           id="rect74" />
         <circle
+           id="stud-slot-shadow"
+           cx="119.5"
+           cy="120.5"
+           r="26.5"
+           fill="url(#stud-cast-shadow-l)" />
+        <circle
+           id="stud-slot-rim"
            cx="114"
            cy="114"
-           r="21"
-           fill="#C7CCD3"
-           filter="url(#stud-shadow-l)"
-           id="circle53" />
+           r="21.5"
+           fill="url(#stud-rim-slot-l)" />
         <circle
+           id="stud-slot-face"
            cx="114"
            cy="114"
-           r="21"
-           fill="none"
-           stroke="#FFFFFF"
-           stroke-opacity="0.65"
-           stroke-width="1.2"
-           id="circle54" />
-        <!-- Crisp outer brick border -->
-        <rect
-           x="0"
-           y="0"
-           width="152"
-           height="152"
-           fill="none"
-           stroke="#1E293B"
-           stroke-width="1.8"
-           id="rect54" />
+           r="19.8"
+           fill="#C7CCD3" />
       </g>
+      <!-- Crisp outer brick border -->
+      <rect
+         x="0"
+         y="0"
+         width="152"
+         height="152"
+         fill="none"
+         stroke="#1E293B"
+         stroke-width="1.8"
+         id="rect75"
+         style="stroke:#1e293b;stroke-opacity:0" />
     </g>
     <!-- Brand Typography -->
     <g
-       transform="translate(248, 0)"
-       id="g60">
-      <!-- Eyebrow badge -->
+       id="brand-typography"
+       transform="translate(248, 0)">
       <rect
          x="0"
          y="54"
@@ -687,13 +834,13 @@
          fill-opacity="0.92"
          stroke="#E2E8F0"
          stroke-width="1"
-         id="rect55" />
+         id="rect76" />
       <circle
          cx="15"
          cy="66"
          r="4"
          fill="#00B8C2"
-         id="circle55" />
+         id="circle76" />
       <text
          x="27"
          y="70"
@@ -702,8 +849,7 @@
          font-weight="600"
          letter-spacing="1.4"
          fill="#475569"
-         id="text55">NETMODULES LTD · STUDIO</text>
-      <!-- Main Wordmark -->
+         id="text76">NETMODULES LTD · STUDIO</text>
       <text
          x="0"
          y="138"
@@ -712,8 +858,7 @@
          font-weight="800"
          letter-spacing="-1.2"
          fill="#1E293B"
-         id="text56">NetModules</text>
-      <!-- Tagline -->
+         id="text77">NetModules</text>
       <text
          x="2"
          y="172"
@@ -721,11 +866,34 @@
          font-size="18"
          font-weight="400"
          fill="#475569"
-         id="text57">Modular .NET &amp; AI engineering — built for a brighter tomorrow.</text>
-      <!-- Minimal capability strip -->
+         id="text78">Modular .NET &amp; AI engineering — built for a brighter tomorrow.</text>
       <g
          transform="translate(2, 198)"
-         id="g59">
+         id="g80">
+        <rect
+           x="0"
+           y="3"
+           width="10"
+           height="10"
+           rx="2.5"
+           fill="#E20000"
+           id="rect78" />
+        <rect
+           x="15"
+           y="3"
+           width="10"
+           height="10"
+           rx="2.5"
+           fill="#00DAE2"
+           id="rect79" />
+        <rect
+           x="30"
+           y="3"
+           width="10"
+           height="10"
+           rx="2.5"
+           fill="#9AE200"
+           id="rect80" />
         <text
            x="54"
            y="12.5"
@@ -734,7 +902,7 @@
            font-weight="500"
            letter-spacing="0.4"
            fill="#64748B"
-           id="text59">Event-Driven Architecture  ·  Local &amp; Cloud AI  ·  Cross-Platform .NET</text>
+           id="text80">Event-Driven Architecture  ·  Local &amp; Cloud AI  ·  Cross-Platform .NET</text>
       </g>
     </g>
     <!-- Outer hairline border -->
@@ -747,30 +915,6 @@
        fill="none"
        stroke="#E2E8F0"
        stroke-width="1.5"
-       id="rect60" />
+       id="rect81" />
   </g>
-  <rect
-     x="250"
-     y="201"
-     width="10"
-     height="10"
-     rx="2.5"
-     fill="#e20000"
-     id="rect57-8" />
-  <rect
-     x="280"
-     y="201"
-     width="10"
-     height="10"
-     rx="2.5"
-     fill="#9ae200"
-     id="rect58-9" />
-  <rect
-     x="265"
-     y="201"
-     width="10"
-     height="10"
-     rx="2.5"
-     fill="#00dae2"
-     id="rect59-4" />
 </svg>
