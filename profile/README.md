@@ -94,5 +94,5 @@
 
 <p align="center">
   <strong>Building something ambitious?</strong> Let's snap the right pieces together.<br />
-  <a href="https://netmodules.net/">netmodules.net</a> · <a href="https://github.com/netmodules/NetModules">NetModules Core</a> · <a href="https://www.nuget.org/packages?q=NetModules">NuGet Packages</a>
+  <a href="https://netmodules.net/">netmodules.net</a> · <a href="https://github.com/netmodules/NetModules">NetModules Core</a> · <a href="https://www.nuget.org/profiles/NetModules">NuGet Packages</a>
 </p>
